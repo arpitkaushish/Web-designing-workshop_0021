@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanCart - Tech &amp; Desk Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Responsive Navbar -->
+    <header class="navbar">
+        <div class="logo">Urban<span>Cart</span></div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <nav class="nav-links">
+            <a href="#products">Gadgets</a>
+            <a href="#shipping">Shipping</a>
+            <a href="#order">Buy Now</a>
+            <a href="#order">Cart (2)</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Upgrade Your Workspace</h1>
+        <p>Minimalist <b>tech accessories</b> and <i>study essentials</i> at student-friendly prices.</p>
+    </section>
+
+    <!-- Product Grid -->
+    <main id="products" class="container">
+        <h2>Trending Gadgets</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.AZEI7FBGWvXRRItFfHg3NQHaEN?r=0&pid=Api&h=220&P=0">
+                <h3>RGB Mechanical Keyboard</h3>
+                <p>Tactile blue switches with compact 75% layout.</p>
+                <p class="price">&#8377;2,199 <del>&#8377;3,499</del></p>
+                <a href="#order" class="btn">Buy Now</a>
+            </div>
+            <div class="card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.BAFkUUPpGY2V1OAEofqfKgHaEj?r=0&pid=Api&h=220&P=0">
+                <h3>Ergonomic Wireless Mouse</h3>
+                <p>Silent clicks with adjustable DPI and USB-C charging.</p>
+                <p class="price">&#8377;899 <del>&#8377;1,499</del></p>
+                <a href="#order" class="btn">Buy Now</a>
+            </div>
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Sfv4EMcsvg49gRYExFBJ0QHaHa?r=0&pid=Api&h=220&P=0">
+                <h3>Study LED Desk Lamp</h3>
+                <p>3 brightness modes with eye-care warm light.</p>
+                <p class="price">&#8377;649 <del>&#8377;1,199</del></p>
+                <a href="#order" class="btn">Buy Now</a>
+            </div>
+            <div class="card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Q1peVqvE9erYUTVhqvnEEgHaHa?r=0&pid=Api&h=220&P=0">
+                <h3>20,000mAh Fast Power Bank</h3>
+                <p>22.5W fast charging with dual USB-C ports.</p>
+                <p class="price">&#8377;1,499 <del>&#8377;2,499</del></p>
+                <a href="#order" class="btn">Buy Now</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Shipping & Warranty Table -->
+    <section id="shipping" class="container">
+        <h2>Delivery &amp; Warranty Info</h2>
+        <table>
+            <caption>UrbanCart Shipping Options</caption>
+            <tr>
+                <th>Order Type</th>
+                <th>Delivery Time</th>
+                <th>Warranty</th>
+            </tr>
+            <tr>
+                <td>Regular Order</td>
+                <td>3 - 4 Days</td>
+                <td rowspan="2">1 Year Brand Warranty</td>
+            </tr>
+            <tr>
+                <td>Express Delivery</td>
+                <td>Next Day</td>
+            </tr>
+            <tr>
+                <td>Campus Bulk Deal</td>
+                <td colspan="2">Free Delivery + Extra 10% Student Discount</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Quick Order Form -->
+    <section id="order" class="container">
+        <h2>Place Your Order</h2>
+        <form action="#" method="post" class="order-form">
+            <label>Your Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email ID:</label>
+            <input type="email" placeholder="you@example.com" required>
+
+            <label>Choose Gadget:</label>
+            <select>
+                <option>RGB Mechanical Keyboard - &#8377;2,199</option>
+                <option>Ergonomic Wireless Mouse - &#8377;899</option>
+                <option>Study LED Desk Lamp - &#8377;649</option>
+                <option>20,000mAh Fast Power Bank - &#8377;1,499</option>
+            </select>
+
+            <label>Delivery Address:</label>
+            <textarea rows="3" placeholder="Hostel / House No, Street, City" required></textarea>
+
+            <button type="submit" class="btn">Confirm Order</button>
+            <button type="reset" class="btn-clear">Reset</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 UrbanCart Store | Built with HTML &amp; CSS</p>
+    </footer>
+
+</body>
+</html>
